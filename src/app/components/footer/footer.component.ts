@@ -3,7 +3,7 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-footer',
   standalone: true,
-  template: `<div class="bottom">© 2026 Tawhid Ather — built with Angular.</div>`,
+  template: `<div class="bottom">© 2026 Tawhid Ather · Built with Angular</div>`,
   styles: [`
     .bottom {
       text-align: center;

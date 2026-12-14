@@ -12,7 +12,7 @@
       </div>
     </div>
 
-    <form (ngSubmit)="onSubmit()" *ngIf="!submitted">
+    <form ngNativeValidate (ngSubmit)="onSubmit()" *ngIf="!submitted">
       <div>
         <label for="name">Name</label>
         <input id="name" type="text" name="name" [(ngModel)]="name" required />
@@ -25,9 +25,9 @@
         <label for="message">Message</label>
         <textarea id="message" name="message" [(ngModel)]="message" required></textarea>
       </div>
-      <button class="submit" type="submit">Send message</button>
+      <button class="submit" type="submit">Open email draft</button>
     </form>
 
-    <p class="sent" *ngIf="submitted">Thanks — wire this form up to an email service to actually receive it.</p>
+    <p class="sent" *ngIf="submitted">Your email app should open with the message ready to send. If it doesn't, email {{ data.profile.email }}.</p>
   </div>
 </footer>

@@ -1,4 +1,4 @@
-# Tawhid Ather — Portfolio
+# Tawhid Ather: Portfolio
 
 Personal developer portfolio built with Angular 18 (standalone components).
 Live at **[redsuperninja.github.io](https://redsuperninja.github.io)**.
@@ -7,20 +7,21 @@ Live at **[redsuperninja.github.io](https://redsuperninja.github.io)**.
 
 ## Sections
 
-- **Experience** — LASP software developer internship and Senior RA role (CU Boulder)
-- **Skills** — languages, CI/CD & DevOps tooling, web frameworks, AI/cloud
-- **Projects** — featured builds (Budget Buddy, NER Tenets ETL pipeline,
+- **Experience**: LASP software developer internship and Senior RA role (CU Boulder)
+- **Skills**: languages, CI/CD & DevOps tooling, web frameworks, AI/cloud
+- **Projects**: featured builds (Budget Buddy, NER Tenets ETL pipeline,
   Stolen Palor, Festo agentic frontend generator, SpotU) plus a compact grid
   of additional projects
-- **Resume** — one-page PDF at `public/Tawhid_Ather_Resume.pdf`, linked from
+- **Resume**: one-page PDF at `public/Tawhid_Ather_Resume.pdf`, linked from
   the nav, hero, and contact sections
-- **DevOps & Infrastructure** — what's shipped, in progress, and next
-- **Demos** — embedded video walkthroughs (no source code, results only)
-- **Contact** — email, LinkedIn, GitHub
+- **Screenshots**: a gallery of the projects that have an image
+- **DevOps & Infrastructure**: what's shipped, in progress, and next
+- **Demos**: embedded video walkthroughs (no source code, results only)
+- **Contact**: email, LinkedIn, GitHub
 
 ## Tech stack
 
-Angular 18 · TypeScript · SCSS · standalone components · no UI library —
+Angular 18 · TypeScript · SCSS · standalone components · no UI library;
 all styling is hand-written design tokens (see `src/styles.scss`).
 
 ## Getting started
@@ -71,7 +72,7 @@ optional `youtubeId`:
 
 Get `VIDEO_ID` from the share URL: `https://youtu.be/VIDEO_ID` →
 `youtubeId: 'VIDEO_ID'`. Leave it unset and the card shows a placeholder
-instead. No source-code links live in this section by design — it's for
+instead. No source-code links live in this section by design, it's for
 showing results, not implementation.
 
 ## Deployment
@@ -85,10 +86,10 @@ on every push to `main`:
 4. Publishes `dist/portfolio/browser` via `actions/deploy-pages`
 
 Pages source is set to **GitHub Actions** under
-**Settings → Pages → Build and deployment**. No manual deploy step needed —
+**Settings → Pages → Build and deployment**. No manual deploy step needed;
 just push to `main` and check the **Actions** tab.
 
 ## License
 
-Personal portfolio — content and resume details are © Tawhid Ather.
+Personal portfolio, content and resume details are © Tawhid Ather.
 Feel free to fork the structure/code for your own portfolio.

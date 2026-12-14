@@ -12,15 +12,16 @@ section { padding: 72px 0; border-bottom: 1px solid var(--line); }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
   gap: 22px;
 }
-@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
 .card {
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
+  width: 100%;
+  max-width: 720px;
 }
 .frame {
   aspect-ratio: 16 / 9;
@@ -58,11 +59,3 @@ section { padding: 72px 0; border-bottom: 1px solid var(--line); }
 .info { padding: 16px 18px; }
 .info h3 { font-size: 15px; margin-bottom: 4px; }
 .info p { color: var(--muted); font-size: 13px; margin: 0; }
-.note {
-  margin-top: 24px;
-  font-family: var(--font-mono);
-  font-size: 13px;
-  color: var(--muted);
-  border-left: 2px solid var(--amber);
-  padding-left: 14px;
-}
