@@ -6,6 +6,8 @@
     </div>
   </div>
 
+  <img class="shot" *ngIf="project.image" [src]="project.image.src" [alt]="project.image.alt" loading="lazy" />
+
   <p class="summary">{{ project.summary }}</p>
 
   <ul class="bullets" *ngIf="!compact">

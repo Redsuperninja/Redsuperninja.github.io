@@ -19,7 +19,10 @@ export class ContactComponent {
   constructor(public data: PortfolioDataService) {}
 
   onSubmit(): void {
-    // Wire this up to Formspree, EmailJS, or a backend endpoint.
+    // No backend: hand the message to the visitor's email app.
+    const subject = encodeURIComponent(`Portfolio message from ${this.name}`);
+    const body = encodeURIComponent(`${this.message}\n\n${this.name} (${this.email})`);
+    window.location.href = `mailto:${this.data.profile.email}?subject=${subject}&body=${body}`;
     this.submitted = true;
   }
 }

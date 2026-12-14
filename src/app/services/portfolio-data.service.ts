@@ -30,6 +30,7 @@ export interface Project {
   subtitle: string;
   dates: string;
   featured: boolean;
+  image?: { src: string; alt: string };
   summary: string;
   bullets: string[];
   tags: string[];
@@ -69,7 +70,7 @@ export class PortfolioDataService {
       title: 'Software Developer Intern',
       org: 'Laboratory for Atmospheric and Space Physics (LASP), CU Boulder',
       location: 'Boulder, CO',
-      dates: 'May 2025 — May 2026',
+      dates: 'May 2025 to May 2026',
       bullets: [
         'Built Python/Flask backend services and middleware supporting CI/CD pipelines for infrastructure used daily by 50+ researchers.',
         'Built a full-stack Angular/TypeScript URL shortener letting scientists and engineers manage links to research data and papers.',
@@ -85,7 +86,7 @@ export class PortfolioDataService {
       title: 'Senior Resident Advisor',
       org: 'University of Colorado Boulder',
       location: 'Boulder, CO',
-      dates: 'Aug 2023 — May 2026',
+      dates: 'Aug 2023 to May 2026',
       bullets: [
         'Supervised and mentored 18 Resident Advisors across two halls serving 600+ students; led staff meetings, trainings and scheduling.',
         'Handled confidential student records under FERPA, applying data privacy practices to sensitive personal information.',
@@ -106,9 +107,9 @@ export class PortfolioDataService {
   readonly projects: Project[] = [
     {
       id: 'budget-buddy',
-      name: 'Budget Buddy — Local-First Budgeting & Tax-Prep App',
+      name: 'Budget Buddy: Local-First Budgeting & Tax-Prep App',
       subtitle: 'Solo project · FastAPI + Expo',
-      dates: '2026 — Present',
+      dates: '2026 to Present',
       featured: true,
       summary:
         'A private, local-first finance app: a Python FastAPI + SQLite \u201cHome Base\u201d running on the user\u2019s own computer and an Expo (React Native) phone app for iPhone and Android that syncs over home Wi-Fi.',
@@ -123,7 +124,7 @@ export class PortfolioDataService {
     },
     {
       id: 'ner-tenets',
-      name: 'NER Tenets — Net Effective Rent ETL Pipeline',
+      name: 'NER Tenets: Net Effective Rent ETL Pipeline',
       subtitle: 'Solo project · Data engineering',
       dates: '2026',
       featured: true,
@@ -139,9 +140,9 @@ export class PortfolioDataService {
     },
     {
       id: 'stolen-palor',
-      name: 'Stolen Palor — Action Roguelike',
+      name: 'Stolen Palor: Action Roguelike',
       subtitle: 'In progress · Godot 4 .NET / C#',
-      dates: '2026 — Present',
+      dates: '2026 to Present',
       featured: true,
       summary:
         'An action roguelike where players raid realms and steal pets that act as their weapons.',
@@ -154,12 +155,13 @@ export class PortfolioDataService {
     },
     {
       id: 'inky-illustrations',
-      name: 'Ava Mitchell — Artist Portfolio',
+      image: { src: 'projects/ava.jpg', alt: 'Gallery page of the Ava Mitchell portfolio site' },
+      name: 'Ava Mitchell: Artist Portfolio',
       subtitle: 'Client project · Live in production',
-      dates: '2026 — Present',
+      dates: '2026 to Present',
       featured: true,
       summary:
-        'A responsive Angular 19 portfolio site for visual artist Ava Mitchell, showcasing contemporary ink art, sumi-e inspired work, and watercolor exploration — built, deployed, and actively maintained for a paying client.',
+        'A responsive Angular 19 portfolio site for visual artist Ava Mitchell, showcasing contemporary ink art, sumi-e inspired work, and watercolor exploration. I built and deployed it for a paying client, and I still maintain it.',
       bullets: [
         'Built a client-side rendered Angular 19 app with a component/page/service architecture for maintainable, reusable layout and page modules.',
         'Shipped to production at inkyillustrations.com and continue to maintain and support it as the live site of record for the artist\u2019s work.',
@@ -170,12 +172,13 @@ export class PortfolioDataService {
     },
     {
       id: 'festo',
+      image: { src: 'projects/festo.jpg', alt: 'Festo generator showing the agent chat, code editor and live preview side by side' },
       name: 'Festo Agentic Frontend Generator',
       subtitle: 'Senior Capstone · Team of 6',
-      dates: 'Oct 2025 — May 2026',
+      dates: 'Oct 2025 to May 2026',
       featured: true,
       summary:
-        'A LangChain agent on AWS Bedrock that generates production-ready React, TypeScript, and Tailwind frontends conforming to Festo\u2019s component library — with a human-in-the-loop approval step between every pipeline stage.',
+        'A LangChain agent on AWS Bedrock that generates production-ready React, TypeScript, and Tailwind frontends conforming to Festo\u2019s component library, with a human approval step between every pipeline stage.',
       bullets: [
         'Architected and built the core LangChain agent prototype on AWS Bedrock generating React/TypeScript/Tailwind code from Festo\u2019s official component library.',
         'Designed a human-in-the-loop validation service in JavaScript with approval breakpoints between pipeline stages, giving engineers control before code generation proceeds.',
@@ -187,14 +190,14 @@ export class PortfolioDataService {
     },
     {
       id: 'spotu',
-      name: 'SpotU — Full-Stack Music Discovery Platform',
+      name: 'SpotU: Full-Stack Music Discovery Platform',
       subtitle: 'Team project · Led development',
-      dates: 'Jan 2025 — May 2025',
+      dates: 'Jan 2025 to May 2025',
       featured: true,
       summary:
         'A full-stack music platform with Spotify-powered recommendations, built and led across a team of 5.',
       bullets: [
-        'Led development with Node.js, Express, and PostgreSQL — REST APIs for auth, playlists, and social features.',
+        'Led development with Node.js, Express, and PostgreSQL, building REST APIs for auth, playlists, and social features.',
         'Integrated the Spotify API via OAuth 2.0 for personalized recommendations, serving 100+ test users with rate-limited requests.',
         'Containerized the app with Docker, cutting environment setup time by 75% across the team.',
         'Wrote Mocha unit tests achieving 85% coverage on API routes and core logic.',
@@ -207,7 +210,7 @@ export class PortfolioDataService {
       id: 'dungeon-crawler',
       name: '2D Dungeon Crawler',
       subtitle: 'Solo project · Java',
-      dates: 'Aug 2024 — Dec 2024',
+      dates: 'Aug 2024 to Dec 2024',
       featured: false,
       summary:
         'An object-oriented dungeon crawler built to put Factory, Singleton, Observer, and State patterns into practice on real game architecture.',
@@ -220,12 +223,13 @@ export class PortfolioDataService {
     },
     {
       id: 'slick-floors',
+      image: { src: 'projects/slick.png', alt: 'Caution: Slick Floors title art with a mop bucket, warning sign and restroom stall' },
       name: 'Caution: Slick Floors',
       subtitle: 'Big Mode Game Jam 2026 · Unity / C#',
       dates: 'January 2026',
       featured: false,
       summary:
-        'A momentum-based 2D physics platformer where a mop dynamically alters surface friction — shipped among 647 jam entries, ranking #214 in Theme.',
+        'A momentum-based 2D physics platformer where a mop dynamically alters surface friction. Shipped among 647 jam entries and ranked #214 in Theme.',
       bullets: [
         'Implemented custom physics interactions and an event-driven respawn animation system.',
         'Iterated on balance based on live community playtesting feedback during the jam.'
@@ -262,7 +266,7 @@ export class PortfolioDataService {
       id: 'housing-model',
       name: 'Chicago Housing Price Prediction',
       subtitle: 'Applied ML',
-      dates: 'Aug 2024 — Dec 2024',
+      dates: 'Aug 2024 to Dec 2024',
       featured: false,
       summary: 'A regression model predicting housing prices from multivariate features, reaching an R² of 0.82.',
       bullets: [
@@ -277,7 +281,7 @@ export class PortfolioDataService {
       id: 'disease-model',
       name: 'Contagious Disease Modeling',
       subtitle: 'Computational modeling',
-      dates: 'Jan 2024 — May 2024',
+      dates: 'Jan 2024 to May 2024',
       featured: false,
       summary: 'SIR/SEIR epidemiological models in MATLAB, solved numerically and analyzed for stability.',
       bullets: [
@@ -292,7 +296,7 @@ export class PortfolioDataService {
       id: 'social-platform',
       name: 'Text-Based Social Media Platform',
       subtitle: 'CSCI 2270 · Data Structures Final Project',
-      dates: 'Jan 2024 — May 2024',
+      dates: 'Jan 2024 to May 2024',
       featured: false,
       summary: 'A modular C++ social media simulation modeling users, posts, and interactions with file I/O persistence.',
       bullets: [
