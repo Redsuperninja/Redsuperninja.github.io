@@ -107,6 +107,7 @@ export class PortfolioDataService {
   readonly projects: Project[] = [
     {
       id: 'budget-buddy',
+      image: { src: 'projects/budget-buddy.png', alt: 'Budget Buddy home page showing money in, spent, saved and left over, using made-up demo data' },
       name: 'Budget Buddy: Local-First Budgeting & Tax-Prep App',
       subtitle: 'Solo project · FastAPI + Expo',
       dates: '2026 to Present',
