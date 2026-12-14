@@ -13,6 +13,10 @@ import { PortfolioDataService, VideoDemo } from '../../services/portfolio-data.s
 export class VideoDemosComponent {
   constructor(public data: PortfolioDataService, private sanitizer: DomSanitizer) {}
 
+  get shots() {
+    return this.data.projects.filter((p) => p.image);
+  }
+
   embedUrl(video: VideoDemo): SafeResourceUrl | null {
     const youtubeId = this.extractYouTubeId(video.youtubeId ?? '') || this.extractYouTubeId(video.embedNote ?? '');
     if (!youtubeId) return null;

@@ -75,11 +75,8 @@ export class PortfolioDataService {
         'Built Python/Flask backend services and middleware supporting CI/CD pipelines for infrastructure used daily by 50+ researchers.',
         'Built a full-stack Angular/TypeScript URL shortener letting scientists and engineers manage links to research data and papers.',
         'Automated configuration and deployment of the web app and an SMTP notification service on Linux production servers with Ansible.',
-        'Built an automated email service that monitors user login activity and warns users who pass a set inactivity timeframe.',
         'Wrote Python and Bash CLI tools and a custom log parser that automated deployments, maintenance, error detection and status reporting.',
-        'Provisioned Ubuntu/Debian servers and resolved production issues through root-cause analysis with science and engineering teams.',
-        'Secured applications with OAuth 2.0 and role-based access control; tested and documented REST APIs with Postman.',
-        'Worked in an Agile team using Git/Bitbucket and Jira, with daily stand-ups, sprint planning and code reviews.'
+        'Secured applications with OAuth 2.0 and role-based access control; tested and documented REST APIs with Postman.'
       ]
     },
     {
@@ -89,8 +86,7 @@ export class PortfolioDataService {
       dates: 'Aug 2023 to May 2026',
       bullets: [
         'Supervised and mentored 18 Resident Advisors across two halls serving 600+ students; led staff meetings, trainings and scheduling.',
-        'Handled confidential student records under FERPA, applying data privacy practices to sensitive personal information.',
-        'Mediated resident conflicts and gave crisis support, communicating clearly with students, staff and administrators.'
+        'Handled confidential student records under FERPA, applying data privacy practices to sensitive personal information.'
       ]
     }
   ];
@@ -117,9 +113,7 @@ export class PortfolioDataService {
       bullets: [
         'Designed the database layer with SQLAlchemy models, Alembic migrations, and integer-cents money helpers to avoid floating-point errors.',
         'Implemented encryption at rest with an OS-keyring master key, encrypted columns, encrypted file storage, and a recovery phrase.',
-        'Built accounts and transactions APIs, tax-year reference data (2025, 2026), a versioned sync API contract, and a mobile budget dashboard.',
-        'Maintain 185+ pytest tests with separate server and mobile CI pipelines in GitHub Actions.',
-        'Run development as a roadmap of small pull requests led by specialized AI agents (architect, backend, security, test, mobile, release), with architecture decision records.'
+        'Maintain 185+ pytest tests with separate server and mobile CI pipelines in GitHub Actions.'
       ],
       tags: ['Python', 'FastAPI', 'SQLite', 'SQLAlchemy', 'Expo', 'GitHub Actions', 'Encryption']
     },
@@ -173,7 +167,6 @@ export class PortfolioDataService {
     },
     {
       id: 'festo',
-      image: { src: 'projects/festo.jpg', alt: 'Festo generator showing the agent chat, code editor and live preview side by side' },
       name: 'Festo Agentic Frontend Generator',
       subtitle: 'Senior Capstone · Team of 6',
       dates: 'Oct 2025 to May 2026',
@@ -183,9 +176,7 @@ export class PortfolioDataService {
       bullets: [
         'Architected and built the core LangChain agent prototype on AWS Bedrock generating React/TypeScript/Tailwind code from Festo\u2019s official component library.',
         'Designed a human-in-the-loop validation service in JavaScript with approval breakpoints between pipeline stages, giving engineers control before code generation proceeds.',
-        'Implemented Docker container health monitoring, logging, and automated restart policies across the agent service, validation API, and frontend preview.',
-        'Integrated the validation service into a live interface viewer for real-time frontend preview with interactive agent control.',
-        'Ran the project in Agile/Scrum with multi-week sprints, delivering the core prototype ahead of the November 2025 milestone.'
+        'Implemented Docker container health monitoring, logging, and automated restart policies across the agent service, validation API, and frontend preview.'
       ],
       tags: ['LangChain', 'AWS Bedrock', 'React', 'TypeScript', 'Docker', 'Agentic AI']
     },
@@ -200,9 +191,7 @@ export class PortfolioDataService {
       bullets: [
         'Led development with Node.js, Express, and PostgreSQL, building REST APIs for auth, playlists, and social features.',
         'Integrated the Spotify API via OAuth 2.0 for personalized recommendations, serving 100+ test users with rate-limited requests.',
-        'Containerized the app with Docker, cutting environment setup time by 75% across the team.',
-        'Wrote Mocha unit tests achieving 85% coverage on API routes and core logic.',
-        'Ran bi-weekly Agile sprints with stand-ups, code reviews, and retrospectives.'
+        'Containerized the app with Docker, cutting environment setup time by 75% across the team.'
       ],
       tags: ['Node.js', 'Express', 'PostgreSQL', 'OAuth 2.0', 'Docker', 'Mocha'],
       links: [{ label: 'View on GitHub', url: 'https://github.com/Redsuperninja/SpotU-012-group-1' }]
@@ -321,41 +310,6 @@ export class PortfolioDataService {
   ];
 
   readonly devops: DevOpsItem[] = [
-    {
-      level: 'shipped',
-      title: 'CI/CD pipelines for production infrastructure',
-      description:
-        'Built Python/Flask middleware supporting CI/CD pipelines at LASP, used daily by 50+ scientists and engineers.',
-      tools: 'CI/CD · Flask · Python'
-    },
-    {
-      level: 'shipped',
-      title: 'Configuration management & automated deployment',
-      description:
-        'Used Ansible to automate config management and deployment of production services across Linux servers.',
-      tools: 'Ansible · Linux (Ubuntu, Debian)'
-    },
-    {
-      level: 'shipped',
-      title: 'Containerized services with health monitoring',
-      description:
-        'Implemented Docker container health checks, logging, and automated restart policies on the Festo capstone\u2019s agent, validation, and preview services.',
-      tools: 'Docker · Health Checks'
-    },
-    {
-      level: 'shipped',
-      title: 'GitHub Actions CI and Pages deploys',
-      description:
-        'Run separate server and mobile CI pipelines for Budget Buddy, and deploy this site to GitHub Pages from a GitHub Actions workflow on every push to main.',
-      tools: 'GitHub Actions · pytest · GitHub Pages'
-    },
-    {
-      level: 'shipped',
-      title: 'Containerized data pipeline',
-      description:
-        'Packaged the NER Tenets ETL pipeline with Docker Compose so the same code runs against a local PostgreSQL sandbox or Snowflake.',
-      tools: 'Docker Compose · PostgreSQL · Snowflake'
-    },
     {
       level: 'in-progress',
       title: 'Infrastructure as code',

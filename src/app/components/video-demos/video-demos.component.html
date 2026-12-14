@@ -2,8 +2,8 @@
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">watch</div>
-      <h2>Project demos</h2>
-      <p class="sub">Short walkthroughs of selected projects in action. Reach out if you'd like to see the code.</p>
+      <h2>Demos &amp; screenshots</h2>
+      <p class="sub">Projects in action. Reach out if you'd like to see the code.</p>
     </div>
 
     <div class="grid">
@@ -29,6 +29,29 @@
           <h3>{{ v.title }}</h3>
           <p>{{ v.description }}</p>
         </div>
+      </div>
+
+      <div class="card" *ngFor="let p of shots">
+        <!-- Projects with a live page link their screenshot and title to it. -->
+        <ng-container *ngIf="p.links?.[0] as link; else plain">
+          <a class="shot-link" [href]="link.url" target="_blank" rel="noopener">
+            <div class="frame">
+              <img [src]="p.image!.src" [alt]="p.image!.alt" loading="lazy" />
+            </div>
+            <div class="info">
+              <h3>{{ p.name }}</h3>
+              <p>{{ link.label }} →</p>
+            </div>
+          </a>
+        </ng-container>
+        <ng-template #plain>
+          <div class="frame">
+            <img [src]="p.image!.src" [alt]="p.image!.alt" loading="lazy" />
+          </div>
+          <div class="info">
+            <h3>{{ p.name }}</h3>
+          </div>
+        </ng-template>
       </div>
     </div>
   </div>

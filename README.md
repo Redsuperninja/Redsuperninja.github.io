@@ -14,9 +14,8 @@ Live at **[redsuperninja.github.io](https://redsuperninja.github.io)**.
   of additional projects
 - **Resume**: one-page PDF at `public/Tawhid_Ather_Resume.pdf`, linked from
   the nav, hero, and contact sections
-- **Screenshots**: a gallery of the projects that have an image
-- **DevOps & Infrastructure**: what's shipped, in progress, and next
-- **Demos**: embedded video walkthroughs (no source code, results only)
+- **DevOps & Infrastructure**: what's in progress and next
+- **Demos**: embedded video walkthroughs and project screenshots
 - **Contact**: email, LinkedIn, GitHub
 
 ## Tech stack
