@@ -56,6 +56,12 @@ section { padding: 72px 0; border-bottom: 1px solid var(--line); }
     margin-left: 4px;
   }
 }
+.shot-link {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+  &:hover h3, &:hover p { color: var(--amber); }
+}
 .info { padding: 16px 18px; }
 .info h3 { font-size: 15px; margin-bottom: 4px; }
 .info p { color: var(--muted); font-size: 13px; margin: 0; }

@@ -32,12 +32,26 @@
       </div>
 
       <div class="card" *ngFor="let p of shots">
-        <div class="frame">
-          <img [src]="p.image!.src" [alt]="p.image!.alt" loading="lazy" />
-        </div>
-        <div class="info">
-          <h3>{{ p.name }}</h3>
-        </div>
+        <!-- Projects with a live page link their screenshot and title to it. -->
+        <ng-container *ngIf="p.links?.[0] as link; else plain">
+          <a class="shot-link" [href]="link.url" target="_blank" rel="noopener">
+            <div class="frame">
+              <img [src]="p.image!.src" [alt]="p.image!.alt" loading="lazy" />
+            </div>
+            <div class="info">
+              <h3>{{ p.name }}</h3>
+              <p>{{ link.label }} →</p>
+            </div>
+          </a>
+        </ng-container>
+        <ng-template #plain>
+          <div class="frame">
+            <img [src]="p.image!.src" [alt]="p.image!.alt" loading="lazy" />
+          </div>
+          <div class="info">
+            <h3>{{ p.name }}</h3>
+          </div>
+        </ng-template>
       </div>
     </div>
   </div>
