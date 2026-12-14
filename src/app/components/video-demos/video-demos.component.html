@@ -2,8 +2,8 @@
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">watch</div>
-      <h2>Project demos</h2>
-      <p class="sub">Short walkthroughs of selected projects in action. Reach out if you'd like to see the code.</p>
+      <h2>Demos &amp; screenshots</h2>
+      <p class="sub">Projects in action. Reach out if you'd like to see the code.</p>
     </div>
 
     <div class="grid">
@@ -28,6 +28,15 @@
         <div class="info">
           <h3>{{ v.title }}</h3>
           <p>{{ v.description }}</p>
+        </div>
+      </div>
+
+      <div class="card" *ngFor="let p of shots">
+        <div class="frame">
+          <img [src]="p.image!.src" [alt]="p.image!.alt" loading="lazy" />
+        </div>
+        <div class="info">
+          <h3>{{ p.name }}</h3>
         </div>
       </div>
     </div>
