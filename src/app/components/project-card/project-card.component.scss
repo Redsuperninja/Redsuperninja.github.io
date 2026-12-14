@@ -38,6 +38,11 @@
   color: var(--cyan);
   border: 1px solid var(--line);
 }
+// Small cards keep a thumbnail in the corner so rows stay a similar height.
+.compact { position: relative; }
+.compact .shot { position: absolute; top: 16px; right: 16px; width: 80px; margin: 0; }
+.compact .shot + .summary { margin-top: 14px; }
+.compact:has(.shot) .top { padding-right: 92px; }
 .links { display: flex; gap: 14px; margin-top: auto; }
 .links .btn { align-self: flex-start; }
 .btn {
