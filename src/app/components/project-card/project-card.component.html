@@ -1,5 +1,4 @@
-<article class="card" [class.compact]="compact" [class.has-shot]="project.image">
-<div class="body">
+<article class="card" [class.compact]="compact">
   <div class="top">
     <div>
       <h3>{{ project.name }}</h3>
@@ -22,7 +21,4 @@
       {{ link.label }} →
     </a>
   </div>
-</div>
-
-  <img class="shot" *ngIf="project.image" [src]="project.image.src" [alt]="project.image.alt" loading="lazy" />
 </article>
